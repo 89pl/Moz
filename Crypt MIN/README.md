@@ -185,10 +185,6 @@ crypto-mining-worm/
 └── tests/               # Test files
 ```
 
-## Legal Notice
-
-**This software is for educational and research purposes only. Unauthorized use of this software is illegal and unethical. The authors are not responsible for any misuse or damage caused by this software.**
-
 ## Contributing
 
 1. Fork the repository
